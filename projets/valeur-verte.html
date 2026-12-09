@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valeur verte des logements | Patrick Mwania Mazembe</title>
+<meta name="description" content="Un logement bien classé au DPE se vend-il plus cher qu&#x27;une passoire thermique ?">
+<meta property="og:title" content="Valeur verte des logements | Patrick Mwania Mazembe">
+<meta property="og:description" content="Un logement bien classé au DPE se vend-il plus cher qu&#x27;une passoire thermique ?">
+<meta property="og:image" content="https://pat-pajero85.github.io/assets/img/valeur-verte.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../index.html">Patrick Mwania</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#projets">Projets</a>
+    <a href="../index.html#competences">Compétences</a>
+    <a href="../index.html#contact">Contact</a>
+    <a class="cv" href="../assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>CV (PDF)</a>
+  </nav>
+</header>
+<main id="contenu">
+<article class="fiche">
+  <p class="fil"><a href="../index.html#projets">Projets</a></p>
+  <h1>Valeur verte des logements</h1>
+  <p class="question grande">Un logement bien classé au DPE se vend-il plus cher qu&#x27;une passoire thermique ?</p>
+  <p class="reponse grande">Oui : à caractéristiques égales, une maison classée G se vend 19,5 % moins cher qu&#x27;une maison classée D, et jusqu&#x27;à 26 % en Mayenne et en Sarthe.</p>
+  <p class="outils">Python, SQLite, statsmodels, Power BI, pytest</p>
+  <p class="actions"><a class="bouton" href="https://github.com/pat-pajero85/VALEUR_VERTE_PDL">Voir le code sur GitHub</a></p>
+
+  <div class="sections">
+    <section><h2>Contexte</h2><p>Depuis 2025, les logements classés G ne peuvent plus être mis en location ; les F suivront en 2028. Propriétaires, notaires et collectivités ont besoin de savoir ce que l&#x27;étiquette énergétique change réellement au prix de vente en Pays de la Loire.</p></section>
+    <section><h2>Données</h2><p>246 453 ventes de logements (DVF géolocalisées, juillet 2021 – décembre 2025) et 831 312 diagnostics de performance énergétique de l&#x27;ADEME, sur les cinq départements de la région.</p></section>
+    <section><h2>Démarche</h2><ol class="etapes"><li>Les deux bases n&#x27;ont aucun identifiant commun : rapprochement par adresse normalisée, puis par proximité géographique (50 m au plus), en écartant les 35 523 cas ambigus.</li><li>75 756 ventes reliées à leur DPE (30,7 %).</li><li>Modèle de prix hédonique : écart de prix au m² par étiquette, à surface, commune, époque de construction et trimestre de vente égaux, avec intervalles de confiance.</li><li>Tableau de bord Power BI de 3 pages ; seuls des résultats agrégés sont publiés.</li></ol></section>
+    <section><h2>Résultats</h2><ul class="resultats"><li>Maison A : +13,4 % ; maison G : −19,5 % ; appartement G : −11,0 % par rapport à la classe D.</li><li>Décote d&#x27;une maison G : environ −26 % en Mayenne et en Sarthe, −15 % en Loire-Atlantique.</li><li>8,2 % des DPE de la région sont classés F ou G.</li><li>La comparaison naïve entre communes exagère fortement l&#x27;effet : elle mélange l&#x27;étiquette et l&#x27;écart entre villes et campagne.</li></ul></section>
+    <section><h2>Ce que j'en retiens</h2><p>L&#x27;étiquette énergétique pèse sur les prix, surtout là où le marché est détendu. Le modèle mesure un écart à caractéristiques observées égales, pas une causalité stricte.</p></section>
+  </div>
+  <div class="galerie"><figure><img src="../assets/img/valeur-verte.jpg" alt="Écart de prix par étiquette et par département" loading="lazy"><figcaption>Écart de prix par étiquette et par département</figcaption></figure><figure><img src="../assets/img/valeur-verte-naif.jpg" alt="Le piège de la comparaison entre communes" loading="lazy"><figcaption>Le piège de la comparaison entre communes</figcaption></figure><figure><img src="../assets/img/valeur-verte-carte.jpg" alt="Où sont les passoires thermiques ?" loading="lazy"><figcaption>Où sont les passoires thermiques ?</figcaption></figure></div>
+  <p class="suivant">Projet suivant : <a href="observatoire-emploi.html">Observatoire de l&#x27;emploi data</a></p>
+</article>
+</main>
+<footer class="contact" id="contact">
+  <div class="contact-interieur">
+    <h2>Discutons de votre prochain projet data</h2>
+    <p>Disponible immédiatement, en Pays de la Loire ou en télétravail.</p>
+    <ul class="liens-contact">
+      <li><span>E-mail</span><a data-u="mwania14" data-d="gmail.com" href="#contact">mwania14 [at] gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/patrick-mwania-data-analyst">patrick-mwania-data-analyst</a></li>
+      <li><span>GitHub</span><a href="https://github.com/pat-pajero85">pat-pajero85</a></li>
+      <li><span>CV</span><a href="../assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>Télécharger le CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-u]').forEach(function (a) {
+  var m = a.dataset.u + '@' + a.dataset.d;
+  a.href = 'mailto:' + m; a.textContent = m;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+/* Palette reprise du CV : ardoise + jaune. */
+:root {
+  --ardoise: #2d3138;
+  --ardoise-clair: #3c414a;
+  --jaune: #f2b300;
+  --encre: #1f2329;
+  --gris: #5a606a;
+  --filet: #e1e3e7;
+  --fond: #ffffff;
+  --fond-doux: #f5f6f8;
+  --mesure: 68ch;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  font-family: "Public Sans", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--encre);
+  background: var(--fond);
+}
+
+a { color: var(--encre); text-decoration-color: var(--jaune); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--encre); }
+:focus-visible { outline: 3px solid var(--jaune); outline-offset: 3px; }
+
+.evitement { position: absolute; left: -999px; }
+.evitement:focus { left: 1rem; top: 1rem; background: var(--jaune); padding: .5rem 1rem; z-index: 10; }
+
+/* Barre de navigation */
+.barre {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+  max-width: 72rem; margin: 0 auto; padding: 1.25rem 1.5rem;
+}
+.marque { font-weight: 800; text-decoration: none; font-size: 1.125rem; }
+.barre nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.barre nav a { text-decoration: none; color: var(--gris); }
+.barre nav a:hover { color: var(--encre); }
+.barre nav .cv { color: var(--encre); font-weight: 600; border-bottom: 2px solid var(--jaune); }
+
+main { max-width: 72rem; margin: 0 auto; padding: 0 1.5rem; }
+
+/* Présentation */
+.intro {
+  display: grid; grid-template-columns: 200px 1fr; gap: 3rem; align-items: start;
+  padding: 3rem 0 4rem; border-bottom: 1px solid var(--filet);
+}
+.photo { width: 200px; height: 200px; border-radius: 50%; border: 6px solid var(--jaune); object-fit: cover; }
+h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.05; font-weight: 800; margin: 0; letter-spacing: -0.02em; }
+.titre-pro { font-size: 1.25rem; color: var(--gris); margin: .5rem 0 1.5rem; }
+.apropos { max-width: var(--mesure); }
+.apropos p { margin: 0 0 1rem; }
+
+.actions { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+.bouton {
+  display: inline-block; padding: .7rem 1.2rem; background: var(--ardoise); color: #fff;
+  text-decoration: none; font-weight: 600; border-radius: 4px;
+}
+.bouton:hover { background: var(--ardoise-clair); }
+.bouton.secondaire { background: transparent; color: var(--encre); box-shadow: inset 0 0 0 2px var(--ardoise); }
+
+/* Blocs */
+.bloc { padding: 4rem 0; border-bottom: 1px solid var(--filet); }
+.bloc h2 { font-size: 2rem; font-weight: 800; margin: 0 0 .25rem; letter-spacing: -0.01em; }
+.chapo { color: var(--gris); margin: 0 0 2.5rem; max-width: var(--mesure); }
+
+/* Projets : la question est l'élément fort de la page */
+.projets { list-style: none; margin: 0; padding: 0; }
+.projet + .projet { border-top: 1px solid var(--filet); }
+.projet-lien {
+  display: grid; grid-template-columns: 1fr minmax(0, 420px); gap: 2.5rem; align-items: center;
+  padding: 2.5rem 0; text-decoration: none; color: inherit;
+}
+.projet h3 { font-size: 1rem; font-weight: 600; color: var(--gris); margin: 0 0 .5rem; }
+.question { font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.2; font-weight: 800; margin: 0 0 1rem; letter-spacing: -0.01em; }
+.reponse { border-left: 4px solid var(--jaune); padding-left: 1rem; margin: 0 0 1rem; max-width: var(--mesure); }
+.outils { color: var(--gris); font-size: .9375rem; margin: 0; }
+.projet img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left; border: 1px solid var(--filet); border-radius: 4px; }
+.projet-lien:hover .question { text-decoration: underline; text-decoration-color: var(--jaune); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+
+/* Compétences */
+.competences { width: 100%; border-collapse: collapse; }
+.competences th, .competences td { text-align: left; vertical-align: top; padding: 1rem 1rem 1rem 0; border-bottom: 1px solid var(--filet); }
+.competences thead th { font-size: .9375rem; color: var(--gris); font-weight: 600; }
+.competences tbody th { font-weight: 800; width: 45%; }
+.competences tbody th span { display: block; font-weight: 400; color: var(--gris); font-size: .9375rem; }
+.competences td a { white-space: nowrap; }
+.sous-titre { font-size: 1.25rem; margin: 3rem 0 1rem; }
+.soft { padding-left: 1.2rem; max-width: var(--mesure); }
+.soft li { margin-bottom: .4rem; }
+.langues { color: var(--gris); }
+
+/* Contact : même ardoise que la colonne du CV */
+.contact { background: var(--ardoise); color: #fff; margin-top: 4rem; }
+.contact-interieur { max-width: 72rem; margin: 0 auto; padding: 4rem 1.5rem; }
+.contact h2 { font-size: 2rem; font-weight: 800; margin: 0 0 .5rem; }
+.contact p { color: #c9ccd2; margin: 0 0 2rem; }
+.liens-contact { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.5rem; }
+.liens-contact span { display: block; color: var(--jaune); font-weight: 600; font-size: .9375rem; }
+.liens-contact a { color: #fff; word-break: break-word; }
+
+/* Fiche projet */
+.fiche { padding: 2rem 0 0; }
+.fil { margin: 0 0 1rem; }
+.fiche h1 { font-size: 1.125rem; font-weight: 600; color: var(--gris); letter-spacing: 0; }
+.question.grande { font-size: clamp(1.9rem, 4.5vw, 3rem); max-width: 24ch; margin-top: .5rem; }
+.reponse.grande { font-size: 1.25rem; }
+.sections { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 4rem; margin-top: 3.5rem; border-top: 1px solid var(--filet); }
+.sections section { padding: 2rem 0; border-bottom: 1px solid var(--filet); }
+.sections section:nth-child(3), .sections section:nth-child(4) { grid-column: span 1; }
+.sections h2 { font-size: 1.25rem; margin: 0 0 .75rem; }
+.sections p { margin: 0; }
+.etapes, .resultats { margin: 0; padding-left: 1.3rem; }
+.etapes li, .resultats li { margin-bottom: .5rem; }
+.etapes li::marker { font-weight: 800; }
+.resultats li::marker { color: var(--jaune); }
+.galerie { display: grid; gap: 2.5rem; margin: 3rem 0; }
+.galerie figure { margin: 0; }
+.galerie img { width: 100%; height: auto; border: 1px solid var(--filet); border-radius: 4px; }
+.galerie figcaption { color: var(--gris); font-size: .9375rem; margin-top: .5rem; }
+.suivant { padding: 2rem 0; border-top: 1px solid var(--filet); font-weight: 600; }
+
+@media (max-width: 760px) {
+  .intro { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 1.5rem; }
+  .photo { width: 140px; height: 140px; }
+  .projet-lien { grid-template-columns: 1fr; gap: 1.25rem; }
+  .projet img { order: -1; }
+  .sections { grid-template-columns: 1fr; }
+  .competences tbody th { width: auto; }
+  .competences td a { white-space: normal; }
+}

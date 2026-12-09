@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offre de transport en Pays de la Loire | Patrick Mwania Mazembe</title>
+<meta name="description" content="Où l&#x27;offre de transport collectif est-elle la plus faible dans la région ?">
+<meta property="og:title" content="Offre de transport en Pays de la Loire | Patrick Mwania Mazembe">
+<meta property="og:description" content="Où l&#x27;offre de transport collectif est-elle la plus faible dans la région ?">
+<meta property="og:image" content="https://pat-pajero85.github.io/assets/img/valeur-verte.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../index.html">Patrick Mwania</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#projets">Projets</a>
+    <a href="../index.html#competences">Compétences</a>
+    <a href="../index.html#contact">Contact</a>
+    <a class="cv" href="../assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>CV (PDF)</a>
+  </nav>
+</header>
+<main id="contenu">
+<article class="fiche">
+  <p class="fil"><a href="../index.html#projets">Projets</a></p>
+  <h1>Offre de transport en Pays de la Loire</h1>
+  <p class="question grande">Où l&#x27;offre de transport collectif est-elle la plus faible dans la région ?</p>
+  <p class="reponse grande">Un jour ouvré, 34 % des 7 654 arrêts ont moins de 5 départs, surtout sur le réseau interurbain ALEOP.</p>
+  <p class="outils">Python, SQL, FastAPI, scikit-learn, Power BI</p>
+  <p class="actions"><a class="bouton" href="https://github.com/pat-pajero85/projet-final-patrick">Voir le code sur GitHub</a></p>
+
+  <div class="sections">
+    <section><h2>Contexte</h2><p>Projet final de la formation Wild Code School : repérer les arrêts et créneaux les moins bien desservis, et prévoir l&#x27;offre attendue par arrêt, jour et période horaire.</p></section>
+    <section><h2>Données</h2><p>Horaires publiés au format GTFS par DESTINEO : 4 millions de passages, 20 170 arrêts, 1 029 lignes. Il s&#x27;agit de l&#x27;offre planifiée, pas de la fréquentation.</p></section>
+    <section><h2>Démarche</h2><ol class="etapes"><li>Diagnostic qualité, nettoyage en SQL et base SQLite normalisée (clés, contraintes, vues).</li><li>API REST FastAPI pour consulter arrêts, référentiels et indicateurs, avec tests automatisés.</li><li>Analyse exploratoire par période, type de jour et nombre de lignes.</li><li>Prévision de l&#x27;offre : 5 méthodes comparées, dont du gradient boosting.</li><li>Audit de la première évaluation, qui portait sur des dates presque vides : méthode entièrement revue.</li></ol></section>
+    <section><h2>Résultats</h2><ul class="resultats"><li>20 % des arrêts n&#x27;ont aucun départ entre 6 h et 9 h un jour ouvré.</li><li>L&#x27;offre baisse de 27 % le samedi et de 73 % le dimanche.</li><li>Un profil calendaire simple prévoit l&#x27;offre avec une erreur moyenne de 0,115 départ, près de 4 fois moins que le gradient boosting.</li></ul></section>
+    <section><h2>Ce que j'en retiens</h2><p>Une méthode simple et bien calée bat le machine learning ici, et l&#x27;audit de ma propre évaluation a changé les conclusions : c&#x27;est la partie du projet dont je suis le plus fier.</p></section>
+  </div>
+  <div class="galerie"><figure><img src="../assets/img/transport.jpg" alt="Tableau de bord : où l&#x27;offre est-elle la plus faible ?" loading="lazy"><figcaption>Tableau de bord : où l&#x27;offre est-elle la plus faible ?</figcaption></figure><figure><img src="../assets/img/transport-carte.jpg" alt="Offre par arrêt un jour ouvré" loading="lazy"><figcaption>Offre par arrêt un jour ouvré</figcaption></figure><figure><img src="../assets/img/transport-prevision.jpg" alt="Prévision et offre réelle sur 5 semaines de test" loading="lazy"><figcaption>Prévision et offre réelle sur 5 semaines de test</figcaption></figure></div>
+  <p class="suivant">Projet suivant : <a href="fao-datalab.html">FAO DataLab : sécurité alimentaire</a></p>
+</article>
+</main>
+<footer class="contact" id="contact">
+  <div class="contact-interieur">
+    <h2>Discutons de votre prochain projet data</h2>
+    <p>Disponible immédiatement, en Pays de la Loire ou en télétravail.</p>
+    <ul class="liens-contact">
+      <li><span>E-mail</span><a data-u="mwania14" data-d="gmail.com" href="#contact">mwania14 [at] gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/patrick-mwania-data-analyst">patrick-mwania-data-analyst</a></li>
+      <li><span>GitHub</span><a href="https://github.com/pat-pajero85">pat-pajero85</a></li>
+      <li><span>CV</span><a href="../assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>Télécharger le CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-u]').forEach(function (a) {
+  var m = a.dataset.u + '@' + a.dataset.d;
+  a.href = 'mailto:' + m; a.textContent = m;
+});
+</script>
+</body>
+</html>

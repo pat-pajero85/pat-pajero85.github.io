@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatoire de l&#x27;emploi data | Patrick Mwania Mazembe</title>
+<meta name="description" content="Où sont les offres d&#x27;emploi data en Pays de la Loire, et vers quels postes un junior doit-il se tourner ?">
+<meta property="og:title" content="Observatoire de l&#x27;emploi data | Patrick Mwania Mazembe">
+<meta property="og:description" content="Où sont les offres d&#x27;emploi data en Pays de la Loire, et vers quels postes un junior doit-il se tourner ?">
+<meta property="og:image" content="https://pat-pajero85.github.io/assets/img/valeur-verte.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="../index.html">Patrick Mwania</a>
+  <nav aria-label="Navigation principale">
+    <a href="../index.html#projets">Projets</a>
+    <a href="../index.html#competences">Compétences</a>
+    <a href="../index.html#contact">Contact</a>
+    <a class="cv" href="../assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>CV (PDF)</a>
+  </nav>
+</header>
+<main id="contenu">
+<article class="fiche">
+  <p class="fil"><a href="../index.html#projets">Projets</a></p>
+  <h1>Observatoire de l&#x27;emploi data</h1>
+  <p class="question grande">Où sont les offres d&#x27;emploi data en Pays de la Loire, et vers quels postes un junior doit-il se tourner ?</p>
+  <p class="reponse grande">1 590 offres data en un an, dont 68 % en Loire-Atlantique. L&#x27;analyste décisionnel BI offre presque autant de postes que le data analyst, avec très peu de candidats.</p>
+  <p class="outils">Python, API France Travail, SQLite, Power BI</p>
+  <p class="actions"><a class="bouton" href="https://github.com/pat-pajero85/observatoire-emploi-data">Voir le code sur GitHub</a></p>
+
+  <div class="sections">
+    <section><h2>Contexte</h2><p>En recherche d&#x27;emploi dans la région, je voulais décider où candidater à partir de données officielles plutôt que d&#x27;impressions.</p></section>
+    <section><h2>Données</h2><p>Statistiques de France Travail (API Marché du travail : offres, demandeurs d&#x27;emploi, tension) pour 9 métiers data, et référentiel des métiers et compétences ROME 4.0.</p></section>
+    <section><h2>Démarche</h2><ol class="etapes"><li>169 appels d&#x27;API sur la région, ses 5 départements et la France métropolitaine ; réponses brutes conservées en SQLite.</li><li>Indicateurs : volume d&#x27;offres, demandeurs par offre, tension, évolution depuis fin 2021.</li><li>Comparaison des compétences de chaque métier avec mon profil.</li><li>Tableau de bord Power BI de 2 pages, dont une page « Où postuler ? ».</li></ol></section>
+    <section><h2>Résultats</h2><ul class="resultats"><li>Les offres data reculent de 5 % depuis fin 2021 dans la région, contre 21 % en France.</li><li>Data engineer domine (550 offres) ; data analyst compte 210 offres et 0,76 demandeur par offre.</li><li>Analyste décisionnel BI : 200 offres pour seulement 10 demandeurs d&#x27;emploi.</li><li>86 % de CDI ; un Bac+5 est demandé dans 53 % des offres.</li></ul></section>
+    <section><h2>Ce que j'en retiens</h2><p>Pour un profil junior Python, SQL et Power BI, l&#x27;analyste décisionnel BI est la cible la plus prometteuse : forte demande, peu de concurrence et bonne adéquation des compétences.</p></section>
+  </div>
+  <div class="galerie"><figure><img src="../assets/img/observatoire.jpg" alt="Le marché data en Pays de la Loire" loading="lazy"><figcaption>Le marché data en Pays de la Loire</figcaption></figure><figure><img src="../assets/img/observatoire-2.jpg" alt="Où postuler ? Volume d&#x27;offres et adéquation avec mon profil" loading="lazy"><figcaption>Où postuler ? Volume d&#x27;offres et adéquation avec mon profil</figcaption></figure><figure><img src="../assets/img/observatoire-evol.jpg" alt="Évolution des offres data depuis fin 2021" loading="lazy"><figcaption>Évolution des offres data depuis fin 2021</figcaption></figure></div>
+  <p class="suivant">Projet suivant : <a href="transport.html">Offre de transport en Pays de la Loire</a></p>
+</article>
+</main>
+<footer class="contact" id="contact">
+  <div class="contact-interieur">
+    <h2>Discutons de votre prochain projet data</h2>
+    <p>Disponible immédiatement, en Pays de la Loire ou en télétravail.</p>
+    <ul class="liens-contact">
+      <li><span>E-mail</span><a data-u="mwania14" data-d="gmail.com" href="#contact">mwania14 [at] gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/patrick-mwania-data-analyst">patrick-mwania-data-analyst</a></li>
+      <li><span>GitHub</span><a href="https://github.com/pat-pajero85">pat-pajero85</a></li>
+      <li><span>CV</span><a href="../assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>Télécharger le CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-u]').forEach(function (a) {
+  var m = a.dataset.u + '@' + a.dataset.d;
+  a.href = 'mailto:' + m; a.textContent = m;
+});
+</script>
+</body>
+</html>

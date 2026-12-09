@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrick Mwania Mazembe, data analyst</title>
+<meta name="description" content="Portfolio de Patrick Mwania Mazembe, data analyst junior : SQL, Python, Power BI, données publiques des Pays de la Loire.">
+<meta property="og:title" content="Patrick Mwania Mazembe, data analyst">
+<meta property="og:description" content="Portfolio de Patrick Mwania Mazembe, data analyst junior : SQL, Python, Power BI, données publiques des Pays de la Loire.">
+<meta property="og:image" content="https://pat-pajero85.github.io/assets/img/valeur-verte.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <a class="marque" href="index.html">Patrick Mwania</a>
+  <nav aria-label="Navigation principale">
+    <a href="index.html#projets">Projets</a>
+    <a href="index.html#competences">Compétences</a>
+    <a href="index.html#contact">Contact</a>
+    <a class="cv" href="assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>CV (PDF)</a>
+  </nav>
+</header>
+<main id="contenu">
+<section class="intro">
+  <img class="photo" src="assets/photo.jpg" alt="Patrick Mwania Mazembe" width="200" height="200">
+  <div>
+    <h1>Patrick Mwania Mazembe</h1>
+    <p class="titre-pro">Data analyst junior · données publiques et territoriales</p>
+    <div class="apropos"><p>Après plusieurs années au contact des clients et des fournisseurs, notamment chez Noz à Saint-Berthevin, je me suis formé à la data et à l&#x27;IA à la Wild Code School (titre RNCP niveau 6, 2026).</p><p>Ma spécialité : les données publiques et territoriales. Je pars d&#x27;une vraie question sur les Pays de la Loire (transport, emploi, logement), je vais chercher les données officielles, je les nettoie, je les relie, puis je réponds avec des chiffres, un tableau de bord et une explication claire.</p><p>Ce qui me distingue : je documente mes choix et je dis toujours ce que mes résultats ne montrent pas. Le code et les tests de chaque projet ci-dessous sont publics sur GitHub.</p></div>
+    <p class="actions"><a class="bouton" href="#projets">Voir les projets</a><a class="bouton secondaire" href="assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>Télécharger le CV</a></p>
+  </div>
+</section>
+
+<section class="bloc" id="projets">
+  <h2>Projets</h2>
+  <p class="chapo">Chaque projet part d'une question concrète et y répond avec des données officielles.</p>
+  <ol class="projets"><li class="projet">
+  <a class="projet-lien" href="projets/assistant-sql.html">
+    <div class="projet-texte">
+      <h3>Assistant SQL en langage naturel</h3>
+      <p class="question">Peut-on interroger des données en français, sans écrire une ligne de SQL ?</p>
+      <p class="reponse">Oui : l&#x27;IA écrit la requête, des garde-fous la contrôlent, la base répond. Chaque réponse montre son SQL pour être vérifiable.</p>
+      <p class="outils">Python, SQL, IA générative (Gemini), Streamlit, pytest</p>
+    </div>
+    <img src="assets/img/assistant-sql.jpg" alt="Aperçu du projet Assistant SQL en langage naturel" loading="lazy" width="560" height="315">
+  </a>
+</li><li class="projet">
+  <a class="projet-lien" href="projets/valeur-verte.html">
+    <div class="projet-texte">
+      <h3>Valeur verte des logements</h3>
+      <p class="question">Un logement bien classé au DPE se vend-il plus cher qu&#x27;une passoire thermique ?</p>
+      <p class="reponse">Oui : à caractéristiques égales, une maison classée G se vend 19,5 % moins cher qu&#x27;une maison classée D, et jusqu&#x27;à 26 % en Mayenne et en Sarthe.</p>
+      <p class="outils">Python, SQLite, statsmodels, Power BI, pytest</p>
+    </div>
+    <img src="assets/img/valeur-verte.jpg" alt="Aperçu du projet Valeur verte des logements" loading="lazy" width="560" height="315">
+  </a>
+</li><li class="projet">
+  <a class="projet-lien" href="projets/observatoire-emploi.html">
+    <div class="projet-texte">
+      <h3>Observatoire de l&#x27;emploi data</h3>
+      <p class="question">Où sont les offres d&#x27;emploi data en Pays de la Loire, et vers quels postes un junior doit-il se tourner ?</p>
+      <p class="reponse">1 590 offres data en un an, dont 68 % en Loire-Atlantique. L&#x27;analyste décisionnel BI offre presque autant de postes que le data analyst, avec très peu de candidats.</p>
+      <p class="outils">Python, API France Travail, SQLite, Power BI</p>
+    </div>
+    <img src="assets/img/observatoire.jpg" alt="Aperçu du projet Observatoire de l&#x27;emploi data" loading="lazy" width="560" height="315">
+  </a>
+</li><li class="projet">
+  <a class="projet-lien" href="projets/transport.html">
+    <div class="projet-texte">
+      <h3>Offre de transport en Pays de la Loire</h3>
+      <p class="question">Où l&#x27;offre de transport collectif est-elle la plus faible dans la région ?</p>
+      <p class="reponse">Un jour ouvré, 34 % des 7 654 arrêts ont moins de 5 départs, surtout sur le réseau interurbain ALEOP.</p>
+      <p class="outils">Python, SQL, FastAPI, scikit-learn, Power BI</p>
+    </div>
+    <img src="assets/img/transport.jpg" alt="Aperçu du projet Offre de transport en Pays de la Loire" loading="lazy" width="560" height="315">
+  </a>
+</li><li class="projet">
+  <a class="projet-lien" href="projets/fao-datalab.html">
+    <div class="projet-texte">
+      <h3>FAO DataLab : sécurité alimentaire</h3>
+      <p class="question">Qu&#x27;est-ce qui, dans l&#x27;alimentation d&#x27;un pays, est associé à la sous-nutrition ?</p>
+      <p class="reponse">La disponibilité calorique est le signal le plus fort (corrélation de −0,89). Un profil « régime céréalier pauvre » concentre 65 % des personnes sous-alimentées mesurées.</p>
+      <p class="outils">Python, pandas, scikit-learn, Jupyter</p>
+    </div>
+    <img src="assets/img/fao.jpg" alt="Aperçu du projet FAO DataLab : sécurité alimentaire" loading="lazy" width="560" height="315">
+  </a>
+</li></ol>
+</section>
+
+<section class="bloc" id="competences">
+  <h2>Compétences</h2>
+  <p class="chapo">Chaque compétence renvoie aux projets où je l'ai mise en œuvre.</p>
+  <table class="competences">
+    <thead><tr><th scope="col">Compétence</th><th scope="col">Mise en pratique</th></tr></thead>
+    <tbody><tr><th scope="row">SQL<span>Nettoyage, modélisation relationnelle, requêtes d&#x27;analyse</span></th><td><a href="projets/transport.html">Offre de transport en Pays de la Loire</a>, <a href="projets/assistant-sql.html">Assistant SQL en langage naturel</a>, <a href="projets/valeur-verte.html">Valeur verte des logements</a></td></tr><tr><th scope="row">Python<span>pandas, NumPy, statsmodels, scikit-learn, pytest</span></th><td><a href="projets/valeur-verte.html">Valeur verte des logements</a>, <a href="projets/fao-datalab.html">FAO DataLab : sécurité alimentaire</a>, <a href="projets/transport.html">Offre de transport en Pays de la Loire</a></td></tr><tr><th scope="row">Power BI<span>Modélisation, DAX, mise en forme conditionnelle, thèmes</span></th><td><a href="projets/valeur-verte.html">Valeur verte des logements</a>, <a href="projets/observatoire-emploi.html">Observatoire de l&#x27;emploi data</a>, <a href="projets/transport.html">Offre de transport en Pays de la Loire</a></td></tr><tr><th scope="row">Statistiques et modélisation<span>Régression, tests, validation croisée, clustering</span></th><td><a href="projets/valeur-verte.html">Valeur verte des logements</a>, <a href="projets/fao-datalab.html">FAO DataLab : sécurité alimentaire</a>, <a href="projets/transport.html">Offre de transport en Pays de la Loire</a></td></tr><tr><th scope="row">Données publiques et API<span>France Travail, ADEME, DVF, GTFS, FAO</span></th><td><a href="projets/observatoire-emploi.html">Observatoire de l&#x27;emploi data</a>, <a href="projets/valeur-verte.html">Valeur verte des logements</a>, <a href="projets/transport.html">Offre de transport en Pays de la Loire</a></td></tr><tr><th scope="row">IA générative appliquée aux données<span>Prompting, sortie structurée, garde-fous, évaluation</span></th><td><a href="projets/assistant-sql.html">Assistant SQL en langage naturel</a></td></tr><tr><th scope="row">Applications et API<span>FastAPI, Streamlit</span></th><td><a href="projets/transport.html">Offre de transport en Pays de la Loire</a>, <a href="projets/assistant-sql.html">Assistant SQL en langage naturel</a></td></tr><tr><th scope="row">Versionnement<span>Git et GitHub, README, tests automatisés</span></th><td><a href="projets/valeur-verte.html">Valeur verte des logements</a>, <a href="projets/assistant-sql.html">Assistant SQL en langage naturel</a>, <a href="projets/observatoire-emploi.html">Observatoire de l&#x27;emploi data</a></td></tr></tbody>
+  </table>
+  <h3 class="sous-titre">Savoir-être</h3>
+  <ul class="soft"><li><strong>Rigueur.</strong> Je documente mes décisions et je teste mon code.</li><li><strong>Esprit critique.</strong> J&#x27;ai remis en cause ma propre évaluation sur le projet transport.</li><li><strong>Vulgarisation.</strong> Chaque projet se résume en une question et une réponse compréhensibles par tous.</li><li><strong>Autonomie.</strong> Des données brutes au tableau de bord publié, de bout en bout.</li><li><strong>Relation client.</strong> Plusieurs années d&#x27;échanges avec clients et fournisseurs, en français et en anglais.</li></ul>
+  <p class="langues">Français (langue maternelle), anglais (B2), swahili (C2).</p>
+</section>
+</main>
+<footer class="contact" id="contact">
+  <div class="contact-interieur">
+    <h2>Discutons de votre prochain projet data</h2>
+    <p>Disponible immédiatement, en Pays de la Loire ou en télétravail.</p>
+    <ul class="liens-contact">
+      <li><span>E-mail</span><a data-u="mwania14" data-d="gmail.com" href="#contact">mwania14 [at] gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/patrick-mwania-data-analyst">patrick-mwania-data-analyst</a></li>
+      <li><span>GitHub</span><a href="https://github.com/pat-pajero85">pat-pajero85</a></li>
+      <li><span>CV</span><a href="assets/CV_Patrick_Mwania_Data_Analyst.pdf" download>Télécharger le CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-u]').forEach(function (a) {
+  var m = a.dataset.u + '@' + a.dataset.d;
+  a.href = 'mailto:' + m; a.textContent = m;
+});
+</script>
+</body>
+</html>
