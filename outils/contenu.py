@@ -24,7 +24,7 @@ PROJETS = [
         "stack": ["Python", "SQL", "IA générative (Gemini)", "Streamlit", "pytest"],
         "image": "assistant-sql",
         "repo": f"{GITHUB}/ASSISTANT_SQL_DATA",
-        "demo": None,
+        "demo": "https://assistant-sql-patrick.streamlit.app/",
         "contexte": "Dans beaucoup d'équipes, une question chiffrée simple attend que quelqu'un de l'équipe data "
                     "écrive la requête. Ce projet donne un accès direct aux résultats de mes deux autres projets "
                     "(emploi data et valeur verte), en français, avec une sécurité suffisante pour une démo publique.",
@@ -41,8 +41,10 @@ PROJETS = [
             "justesse, le temps de réponse et la consommation.",
         ],
         "resultats": [
+            "100 % de réponses justes sur 30 questions de test, et toutes les questions pièges bloquées.",
+            "Les 7 exemples de la consigne comptent : sans eux, 93 % seulement, le modèle devenant trop prudent.",
+            "L'évaluation a révélé un vrai bug de données (noms de département vides), corrigé et testé.",
             "Six questions suggérées répondent instantanément, sans appel à l'IA.",
-            "Les tentatives d'écriture dans la base sont bloquées avant exécution.",
             "78 tests automatisés, dont des tests de l'interface.",
         ],
         "conclusion": "L'IA ne remplace pas la rigueur : ce sont le dictionnaire de données, le glossaire et les "

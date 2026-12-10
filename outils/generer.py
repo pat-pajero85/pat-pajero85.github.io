@@ -82,7 +82,7 @@ def accueil() -> str:
       <h3>{e(p['titre'])}</h3>
       <p class="question">{e(p['question'])}</p>
       <p class="reponse">{e(p['reponse'])}</p>
-      <p class="outils">{e(', '.join(p['stack']))}</p>
+      <p class="outils">{e(', '.join(p['stack']))}{' · démo en ligne' if p['demo'] else ''}</p>
     </div>
     <img src="assets/img/{p['image']}.jpg" alt="Aperçu du projet {e(p['titre'])}" loading="lazy" width="560" height="315">
   </a>
@@ -130,13 +130,14 @@ def projet(p: dict, i: int) -> str:
         f'<figure><img src="../assets/img/{img}.jpg" alt="{e(leg)}" loading="lazy"><figcaption>{e(leg)}</figcaption></figure>'
         for img, leg in p["illustrations"])
     suivant = PROJETS[(i + 1) % len(PROJETS)]
+    demo = f'<a class="bouton" href="{p["demo"]}">Essayer la démo en ligne</a>' if p["demo"] else ""
     corps = f"""<article class="fiche">
   <p class="fil"><a href="../index.html#projets">Projets</a></p>
   <h1>{e(p['titre'])}</h1>
   <p class="question grande">{e(p['question'])}</p>
   <p class="reponse grande">{e(p['reponse'])}</p>
   <p class="outils">{e(', '.join(p['stack']))}</p>
-  <p class="actions"><a class="bouton" href="{p['repo']}">Voir le code sur GitHub</a></p>
+  <p class="actions">{demo}<a class="bouton{' secondaire' if p['demo'] else ''}" href="{p['repo']}">Voir le code sur GitHub</a></p>
 
   <div class="sections">
     <section><h2>Contexte</h2><p>{e(p['contexte'])}</p></section>
