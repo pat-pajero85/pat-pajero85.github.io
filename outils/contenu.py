@@ -37,11 +37,12 @@ PROJETS = [
             "Avant exécution, la requête est contrôlée : lecture seule, une seule instruction, tables connues, "
             "200 lignes et 3 secondes au maximum. Une question hors sujet est signalée au lieu d'être inventée.",
             "Si le modèle principal est saturé ou son quota gratuit épuisé, l'appli bascule sur un modèle de secours.",
-            "Un jeu de 40 questions, dont 10 pièges (tentatives de modification, questions hors sujet), mesure la "
+            "Un jeu de 44 questions, dont 10 pièges (tentatives de modification, questions hors sujet), mesure la "
             "justesse, le temps de réponse et la consommation.",
         ],
         "resultats": [
-            "100 % de réponses justes sur 30 questions de test, et toutes les questions pièges bloquées.",
+            "100 % de réponses justes sur 31 questions de test, 10 pièges bloqués sur 10.",
+            "Quand la donnée exacte manque, l'assistant répond avec la plus proche et le signale (3 cas sur 3).",
             "Les 7 exemples de la consigne comptent : sans eux, 93 % seulement, le modèle devenant trop prudent.",
             "L'évaluation a révélé un vrai bug de données (noms de département vides), corrigé et testé.",
             "Six questions suggérées répondent instantanément, sans appel à l'IA.",
