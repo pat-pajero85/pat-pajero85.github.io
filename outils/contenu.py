@@ -29,14 +29,18 @@ PROJETS = [
                     "écrive la requête. Ce projet donne un accès direct aux résultats de mes deux autres projets "
                     "(emploi data et valeur verte), en français, avec une sécurité suffisante pour une démo publique.",
         "donnees": "Les résultats agrégés publiés par mes projets « Observatoire de l'emploi data » et « Valeur verte », "
-                   "réunis dans une base SQLite de 11 tables, décrite colonne par colonne et complétée par un glossaire "
-                   "des indicateurs (décote, passoire thermique, tension du marché…).",
+                   "réunis dans une base SQLite de 14 tables (offres et tension par métier, décote par étiquette DPE, prix "
+                   "médians au m² par type de bien, par année et par étiquette…), décrite colonne par colonne et "
+                   "complétée par un glossaire des indicateurs (décote, passoire thermique, prix observé…).",
         "methode": [
             "La question est envoyée à l'API Gemini avec la description des tables, le glossaire et des exemples.",
             "Le modèle renvoie une requête SQL et une explication en une ou deux phrases pour un non-technicien.",
             "Avant exécution, la requête est contrôlée : lecture seule, une seule instruction, tables connues, "
             "200 lignes et 3 secondes au maximum. Une question hors sujet est signalée au lieu d'être inventée.",
-            "Si le modèle principal est saturé ou son quota gratuit épuisé, l'appli bascule sur un modèle de secours.",
+            "Quand la donnée exacte n'existe pas, le modèle répond avec la plus proche et l'appli l'affiche "
+            "dans un encadré « Réponse approchée ».",
+            "Si le modèle principal est saturé ou son quota gratuit épuisé, l'appli bascule sur un modèle de secours ; "
+            "un script GitHub Actions réveille la démo toutes les 8 heures.",
             "Un jeu de 46 questions, dont 10 pièges (tentatives de modification, questions hors sujet), mesure la "
             "justesse, le temps de réponse et la consommation.",
         ],
@@ -46,7 +50,7 @@ PROJETS = [
             "Les 7 exemples de la consigne comptent : sans eux, 93 % seulement, le modèle devenant trop prudent.",
             "L'évaluation a révélé un vrai bug de données (noms de département vides), corrigé et testé.",
             "Six questions suggérées répondent instantanément, sans appel à l'IA.",
-            "78 tests automatisés, dont des tests de l'interface.",
+            "105 tests automatisés, dont des tests de l'interface.",
         ],
         "conclusion": "L'IA ne remplace pas la rigueur : ce sont le dictionnaire de données, le glossaire et les "
                       "garde-fous qui rendent les réponses justes et vérifiables.",
@@ -79,6 +83,9 @@ PROJETS = [
             "Maison A : +13,4 % ; maison G : −19,5 % ; appartement G : −11,0 % par rapport à la classe D.",
             "Décote d'une maison G : environ −26 % en Mayenne et en Sarthe, −15 % en Loire-Atlantique.",
             "8,2 % des DPE de la région sont classés F ou G.",
+            "Prix médian observé d'une maison dans la région : 2 869 €/m² en classe A contre 1 667 €/m² en G. "
+            "Cet écart brut mélange l'étiquette, le lieu et l'âge du logement : c'est pourquoi le modèle compare "
+            "à caractéristiques égales.",
             "La comparaison naïve entre communes exagère fortement l'effet : elle mélange l'étiquette et "
             "l'écart entre villes et campagne.",
         ],
